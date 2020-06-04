@@ -1,30 +1,30 @@
-Práctica 1: Web scraping
+# ** Práctica 2: Revisión, corrección y cálculos estadísticos del 'Dataset Titanic'**
 
-Descripción
 
-Esta práctica se ha realizado bajo el contexto de la asignatura Tipología y ciclo de vida de los datos, perteneciente al Máster en Ciencia de Datos de la Universitat Oberta de Catalunya. En ella, se aplican técnicas de web scraping mediante el lenguaje de programación Python para extraer así datos de:
+**## Objetivos de la actividad**
 
-(1) amazon de UK, USA, ES, AU, NL, DE. Se hace foco en las mascarillas tipo FFP2 y N95.
+Los objetivos concretos de esta práctica son:
 
-www.amazon.co.uk
+Aprender a aplicar los conocimientos adquiridos y su capacidad de resolución de problemas en entornos nuevos o poco conocidos dentro de contextos más amplios o multidisciplinares.
 
-www.amazon.com
+Saber identificar los datos relevantes y los tratamientos necesarios (integración, limpieza y validación) para llevar a cabo un proyecto analítico.
 
-www.amazon.fr
+Aprender a analizar los datos adecuadamente para abordar la información contenida en los datos.
 
-www.amazon.de
+Identificar la mejor representación de los resultados para aportar conclusiones sobre el problema planteado en el proceso analítico. 
 
-www.amazon.es
+Actuar con los principios éticos y legales relacionados con la manipulación de datos en función del ámbito de aplicación.
 
-www.amazon.it
+Desarrollar las habilidades de aprendizaje que les permitan continuar estudiando de un modo que tendrá que ser en gran medida autodirigido o autónomo.
 
-www.amazon.au
+Desarrollar la capacidad de búsqueda, gestión y uso de información y recursos en el ámbito de la ciencia de datos.
 
-www.amazon.nl
+** ## Dataset empleado:**
 
-(2) www.worldometers.info/coronavirus/
+El dataset que analizaremos en esta práctica está relacionado con el hundimiento del Titanic en 1912.  El conjunto de datos es de libre acceso y está disponible en la plataforma Kaggle, el cual es utilizado para competencias de machine learning donde el principal objetivo es predecir cuales pasajeros sobrevivieron al naufragio del Titanic. 
 
-Miembros del equipo
+
+**##  Miembros del equipo**
 
 La actividad ha sido realizada de manera conjunta por:
 
@@ -32,16 +32,15 @@ Héctor Bastidas
 
 Fernando Cachadiña
 
-Ficheros del código fuente
+**## Ficheros adjuntos:**
 
-• src/proxies.py: Adquisición de direcciones y puertos de proxies válidos.
+• FCACHADINA_PRAC 2_DATOS.ipynb: Notebook Python 3.6 con el código empleado en la limpieza y procesado en Python.
 
-• src/scraper.py: Implementación de métodos de scrapping como Beautiful Soup y selectores CSS para la extracción de datos desde las web de Amazon y Worldometers. Se genera un conjunto de datos en bruto para cada web.
+• XXXX.XXX: Código fuente de R-Studio con el código empleado en la limpieza y procesado en Python.
 
-• src/normalization.py: Implementación de algoritmos para la normalización de los datos extraídos y almacenamiento en una base SQL local.
+• titanicTraindata_python.csv :  Fichero tipo CSV con los datos corregidos del dataset.
 
-Recursos
+**## Recursos**
 
-1 Lawson, R. (2015). Web Scraping with Python. Packt Publishing Ltd. Chapter 2. Scraping the Data.
 
-2 Mitchel, R. (2015). Web Scraping with Python: Collecting Data from the Modern Web. O'Reilly Media, Inc. Chapter 1. Your First Web Scraper.
+

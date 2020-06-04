@@ -1,7 +1,5 @@
-#Práctica 2: Revisión, corrección y cálculos estadísticos del 'Dataset Titanic'
 
-
-## Objetivos de la actividad
+## Objetivos de la actividad:
 
 Los objetivos concretos de esta práctica son:
 
@@ -24,7 +22,7 @@ Desarrollar la capacidad de búsqueda, gestión y uso de información y recursos
 El dataset que analizaremos en esta práctica está relacionado con el hundimiento del Titanic en 1912.  El conjunto de datos es de libre acceso y está disponible en la plataforma Kaggle, el cual es utilizado para competencias de machine learning donde el principal objetivo es predecir cuales pasajeros sobrevivieron al naufragio del Titanic. 
 
 
-##  Miembros del equipo
+##  Miembros del equipo:
 
 La actividad ha sido realizada de manera conjunta por:
 
@@ -40,7 +38,7 @@ Fernando Cachadiña
 
 • titanicTraindata_python.csv :  Fichero tipo CSV con los datos corregidos del dataset.
 
-## Recursos
+## Recursos:
 
 
 
